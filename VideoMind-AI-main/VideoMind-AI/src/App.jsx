@@ -145,8 +145,8 @@ export default function App() {
       const formData = new FormData()
 
       formData.append('file', file)
-      formData.append('start_time', String(start))
-      formData.append('duration', String(length))
+      formData.append('start_seconds', String(start))
+      formData.append('duration_seconds', String(length))
 
       const response = await fetch(`${API_BASE}/api/trim`, {
         method: 'POST',
