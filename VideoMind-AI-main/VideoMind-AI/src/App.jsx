@@ -6,7 +6,7 @@ import {
   Subtitles, Upload, Video, WandSparkles, X
 } from 'lucide-react'
 
-const API_BASE = 'http://127.0.0.1:8000'
+const API_BASE = 'https://videomind-ai-engine.onrender.com'
 
 const suggestions = [
   { icon: ImagePlus, title: 'Animate an image', detail: 'Turn a still image into a moving clip' },
